@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on Satsuki的博客</title>
+    <link>http://localhost:1313/posts/</link>
+    <description>Recent content in Posts on Satsuki的博客</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Thu, 05 Mar 2026 01:53:29 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026.3.5</title>
+      <link>http://localhost:1313/posts/2026-3-5/</link>
+      <pubDate>Thu, 05 Mar 2026 01:53:29 +0000</pubDate>
+      <guid>http://localhost:1313/posts/2026-3-5/</guid>
+      <description>&lt;pre&gt;&lt;code&gt;2026.3.3凌晨我写下绝不三天打鱼和两天晒网，可2026.3.4凌晨我却缺席了blog的建设，因为我去和同事们一起出去吃饭了，这是我这段时间禁欲后的一点小放纵，结合我这段时间的努力，算是劳逸结合了。但是因为我2026.3.4休息，所以我在下午还是再次来到公司进行blog的提升，实现前段时间的规划。
+我成功实现了blog的gitee的上传，这是我2026.3.4下午努力的一个成功，可是我发现了更多的问题，就像是那句话说的一样“知道的越多，越觉得自己的渺小和世界的广袤”，所以我发现了更多的问题，但这也是一件好事，因为不怕发现问题就怕发现不了问题，发现了问题才能更好的解决。
+我接下来需要解决的一个是blog的布局建设，我的blog现在还几乎完全依赖于在hexo上找到的主题，勉强有个简陋的门面，其他的都很简陋，而且我的blog内容的显示也很简陋，完全难以看清写下的内容，我需要优化界面，这些都可以先参考我见过的一些好的网站页面，但是具体的实现我需要去研究和琢磨。
+今日暂时于此封笔。
+&lt;/code&gt;&lt;/pre&gt;</description>
+    </item>
+    <item>
+      <title>2026.3.3</title>
+      <link>http://localhost:1313/posts/2026-3-3/</link>
+      <pubDate>Tue, 03 Mar 2026 02:48:22 +0000</pubDate>
+      <guid>http://localhost:1313/posts/2026-3-3/</guid>
+      <description>&lt;pre&gt;&lt;code&gt;此文写于2026.3.3的凌晨，聊以自慰。
+今天偷懒，暂不进行blog的修改，我的精力已经奉献给了工作和看电视剧《走向共和》（学习历史知识嘛），这几天我一直是晚班，下了班已经是凌晨一点以后，进行完每天的进药和blog的修改后差不多到了凌晨四点左右，倍感疲惫，所以略微在这个凌晨偷点小懒，但我绝不能三天打鱼两天晒网，之后还要勉励自身，努力做些有意义的事情，而不是浪费在无聊的事情上。
+关于此后的blog修改，我已经有了一个大概的思路，之后将徐徐推进，首先是整体布局比如侧边栏的修改，然后是GitHub的一个部署，方便之后的记录和回滚，然后将blog向一个网站的方向推进，可以适当考虑毕设，以此为基，应付学校的琐事，之后在改回来。这是blog的一点修改，我的blog的修改现在还过于依赖网上的教程和AI的帮助，这是不行的，人才是根本，我有必要进行必要的修行和提升，尽量亲历亲为，而不是依赖于外力，建立一个空中楼阁。
+最后以一个荀子先生的“君子生非异也，善假于物也。”为结，勉励自己能够力求进步，这对我来说并不难，因为人已经在谷底，怎么摸爬滚打都是向上，但是不能不动，所以希望自己有所进步。
+&lt;/code&gt;&lt;/pre&gt;</description>
+    </item>
+    <item>
+      <title>Hello World</title>
+      <link>http://localhost:1313/posts/hello-world/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/hello-world/</guid>
+      <description>&lt;p&gt;Welcome to &lt;a href=&#34;https://hexo.io/&#34;&gt;Hexo&lt;/a&gt;! This is your very first post. Check &lt;a href=&#34;https://hexo.io/docs/&#34;&gt;documentation&lt;/a&gt; for more info. If you get any problems when using Hexo, you can find the answer in &lt;a href=&#34;https://hexo.io/docs/troubleshooting.html&#34;&gt;troubleshooting&lt;/a&gt; or you can ask me on &lt;a href=&#34;https://github.com/hexojs/hexo/issues&#34;&gt;GitHub&lt;/a&gt;.&lt;/p&gt;
+&lt;h2 id=&#34;quick-start&#34;&gt;Quick Start&lt;/h2&gt;
+&lt;h3 id=&#34;create-a-new-post&#34;&gt;Create a new post&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;$ hexo new &lt;span style=&#34;color:#e6db74&#34;&gt;&amp;#34;My New Post&amp;#34;&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;More info: &lt;a href=&#34;https://hexo.io/docs/writing.html&#34;&gt;Writing&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&#34;run-server&#34;&gt;Run server&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;$ hexo server
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;More info: &lt;a href=&#34;https://hexo.io/docs/server.html&#34;&gt;Server&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&#34;generate-static-files&#34;&gt;Generate static files&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;$ hexo generate
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;More info: &lt;a href=&#34;https://hexo.io/docs/generating.html&#34;&gt;Generating&lt;/a&gt;&lt;/p&gt;
+&lt;h3 id=&#34;deploy-to-remote-sites&#34;&gt;Deploy to remote sites&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;$ hexo deploy
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;More info: &lt;a href=&#34;https://hexo.io/docs/one-command-deployment.html&#34;&gt;Deployment&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

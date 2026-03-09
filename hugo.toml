@@ -1,0 +1,13 @@
+baseURL = 'https://你的GitHub用户名.github.io/'
+languageCode = 'zh-CN'
+title = 'Satsuki的博客'
+theme = 'PaperMod'  # 关键！指定使用PaperMod主题
+
+[author]
+  name = 'Satsuki'
+
+[params]
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
